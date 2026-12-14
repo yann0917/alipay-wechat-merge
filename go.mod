@@ -7,7 +7,7 @@ require (
 	github.com/gocarina/gocsv v0.0.0-20260824135904-1713ebc4797a
 	github.com/manifoldco/promptui v0.9.0
 	github.com/spf13/cobra v1.10.2
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 )
 
 require (
